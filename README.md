@@ -436,8 +436,6 @@ Con Docker en marcha:
 
 Spring Boot arranca PostgreSQL con `compose.yaml` y Hibernate crea o actualiza las tablas a partir de las entidades (`spring.jpa.hibernate.ddl-auto=update`). En Windows se usa `mvnw.cmd`.
 
-Si en Linux o macOS aparece `Permission denied`, falta el permiso de ejecución del wrapper: `chmod +x mvnw` (o ejecutar `sh mvnw spring-boot:run`).
-
 Una vez arrancada:
 
 - Aplicación web: `http://localhost:8080`
